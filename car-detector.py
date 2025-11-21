@@ -161,9 +161,7 @@ plt.show()
 
 yaml_path = "working/dataset.yaml"
 
-model = YOLO("echo "# car-detection-ultralytics-yolov8n" >> README.md
-git init
-git add README.md.pt")
+model = YOLO("yolov8n.pt")
 
 model.info()
 
