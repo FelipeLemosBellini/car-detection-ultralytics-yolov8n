@@ -1,0 +1,5 @@
+train: ../working/dataset/images/train
+val: ../working/dataset/images/val
+
+nc: 1
+names: ['car']
